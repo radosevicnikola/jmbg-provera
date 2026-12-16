@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Provera JMBG-a</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="script.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Provera <span>JMBG</span>-a</h2>
+        <p class="opis">Unesite jedinstveni matični broj građana (13 cifara).</p>
+
+        <form onsubmit="proveriSve(); return false;">
+            <label for="jmbg">JMBG:</label>
+            <input type="text" id="jmbg" maxlength="13" autocomplete="off" onkeyup="proveriJmbg();">
+            <span id="poruka" class="poruka"></span>
+
+            <button type="submit">Proveri</button>
+        </form>
+
+        <button type="button" class="dugme-sporedno" onclick="generisiPrimer();">Generiši primer</button>
+
+        <div id="rezultat"></div>
+    </div>
+
+    <p class="napomena">Sve provere se rade u vašem pregledaču i broj se nigde ne šalje.
+    Ispravna kontrolna cifra znači samo da je broj matematički ispravan,
+    ne i da je zaista dodeljen nekoj osobi.</p>
+
+</body>
+</html>

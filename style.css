@@ -1,0 +1,155 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #F7F8F4;
+    color: #2A2C2C;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 480px;
+    margin: 50px auto;
+    background: #2A2C2C;
+    color: #F7F8F4;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+h2 span {
+    background: #ccff00;
+    color: #2A2C2C;
+    padding: 0 6px;
+    border-radius: 4px;
+}
+
+.opis {
+    text-align: center;
+    color: #949494;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #949494;
+    border-radius: 8px;
+    font-size: 22px;
+    letter-spacing: 3px;
+    font-family: Consolas, monospace;
+    background: #2A2C2C;
+    color: #F7F8F4;
+    box-sizing: border-box;
+}
+
+input:focus {
+    border-color: #2E6CFF;
+    outline: none;
+}
+
+.poruka {
+    display: block;
+    min-height: 20px;
+    margin: 8px 0 18px;
+    font-size: 14px;
+}
+
+.ok {
+    color: #ccff00;
+}
+
+.greska {
+    color: #2E6CFF;
+}
+
+button,
+.btn {
+    display: block;
+    width: 100%;
+    background: #ccff00;
+    color: #2A2C2C;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+button:hover,
+.btn:hover {
+    background: #b8e600;
+}
+
+.dugme-sporedno {
+    background: none;
+    color: #ccff00;
+    border: 1px solid #949494;
+    margin-top: 10px;
+}
+
+.dugme-sporedno:hover {
+    background: #3a3c3c;
+}
+
+.result-box {
+    background: #3a3c3c;
+    border-radius: 10px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+}
+
+.result-box span {
+    color: #949494;
+    display: inline-block;
+    width: 140px;
+}
+
+.summary {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.summary.ispravan {
+    background: #ccff00;
+    color: #2A2C2C;
+}
+
+.summary.neispravan {
+    background: #2E6CFF;
+    color: #F7F8F4;
+}
+
+.summary ul {
+    font-weight: normal;
+    margin: 8px 0 0;
+}
+
+.napomena {
+    width: 480px;
+    margin: 0 auto 40px;
+    color: #949494;
+    font-size: 13px;
+    text-align: center;
+}
+
+#rezultat {
+    margin-top: 20px;
+}
